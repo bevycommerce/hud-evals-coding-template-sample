@@ -45,9 +45,9 @@ class APIHandler(BaseHTTPRequestHandler):
                 return
 
             users = {
-                "1": {"id": 1, "name": "Alice", "email": "alice@example.com"},
-                "2": {"id": 2, "name": "Bob", "email": "bob@example.com"},
-                "3": {"id": 3, "name": "Charlie", "email": "charlie@example.com"},
+                "1": {"i": 1, "name": "Alice", "email": "alice@example.com"},
+                "2": {"i": 2, "name": "Bob", "email": "bob@example.com"},
+                "3": {"i": 3, "name": "Charlie", "email": "charlie@example.com"},
             }
             user = users.get(user_id)
             if user:
